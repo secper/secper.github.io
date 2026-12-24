@@ -22,15 +22,15 @@ export default defineConfig({
         },
         {
           label: "数据库",
-          autogenerate: { directory: "db" },
+          items: [{ autogenerate: { directory: "db" } }],
         },
         {
           label: "前端",
-          autogenerate: { directory: "frontend" },
+          items: [{ autogenerate: { directory: "frontend" } }],
         },
         {
           label: "工具",
-          autogenerate: { directory: "tools" },
+          items: [{ autogenerate: { directory: "tools" } }],
         },
       ],
     }),
